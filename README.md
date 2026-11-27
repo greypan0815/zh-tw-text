@@ -8,6 +8,14 @@ Small, dependency-free helpers for Taiwan Mandarin (zh-TW) UI copy:
 
 Extracted from [Bit-Riches](https://www.bit-riches.com/), where it checks every zh-TW translation file in CI.
 
+## Install
+
+```bash
+npm install zh-tw-text
+```
+
+Node.js 18 or later. ES modules only.
+
 ## Usage
 
 ```js
