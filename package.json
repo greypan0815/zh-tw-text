@@ -1,0 +1,42 @@
+{
+  "name": "zh-tw-text",
+  "version": "0.1.0",
+  "description": "Taiwan Mandarin (zh-TW) text helpers: CJK–Latin spacing and a glossary check for mainland-leaning terms.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/greypan0815/zh-tw-text.git"
+  },
+  "homepage": "https://github.com/greypan0815/zh-tw-text#readme",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "bin": {
+    "zh-tw-check": "./cli/zh-tw-check.js"
+  },
+  "files": [
+    "src",
+    "cli",
+    "!src/**/*.test.js"
+  ],
+  "scripts": {
+    "test": "vitest run"
+  },
+  "keywords": [
+    "zh-TW",
+    "traditional-chinese",
+    "taiwan",
+    "i18n",
+    "cjk",
+    "spacing",
+    "glossary",
+    "lint"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "vitest": "^4.1.10"
+  }
+}
