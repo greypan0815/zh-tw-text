@@ -13,7 +13,7 @@
     ".": "./src/index.js"
   },
   "bin": {
-    "zh-tw-check": "./cli/zh-tw-check.js"
+    "zh-tw-check": "cli/zh-tw-check.js"
   },
   "files": [
     "src",
