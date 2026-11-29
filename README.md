@@ -6,7 +6,7 @@ Small, dependency-free helpers for Taiwan Mandarin (zh-TW) UI copy:
 - **`findGlossaryTerms(text, { rules })`**: finds mainland-leaning terms that survive a Simplified → Traditional conversion (`創建` → `建立`, `視頻` → `影片`).
 - **`zh-tw-check`**: a command that scans files or directories and exits `1` when it finds a term.
 
-Extracted from [Bit-Riches](https://www.bit-riches.com/), where it checks every zh-TW translation file in CI.
+Extracted from [Bit-Riches](https://www.bit-riches.com/).
 
 ## Install
 
@@ -34,6 +34,17 @@ npx zh-tw-check --extended --ext .json,.md docs
 Lines that contain `glossary-allow` are skipped, for intentional exceptions.
 
 `CORE_RULES` are unambiguous in UI copy. `EXTENDED_RULES` are common but sometimes correct in Taiwan too (for example `用戶`), so they are opt-in.
+
+The command exits `0` when nothing is found, `1` when it finds a term, and `2` on a usage error: no path, a path that does not exist, `--ext` without a value, or no file matching the extensions.
+
+## Development
+
+```bash
+npm install
+npm test
+```
+
+The library and the command run on Node.js 18 or later, but the test runner (vitest 4 and its dependency vite) needs Node.js 20.19 or later (or 22.12 or later).
 
 ## 中文說明
 
