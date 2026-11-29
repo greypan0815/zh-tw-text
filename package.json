@@ -3,6 +3,7 @@
   "version": "0.1.0",
   "description": "Taiwan Mandarin (zh-TW) text helpers: CJK–Latin spacing and a glossary check for mainland-leaning terms.",
   "type": "module",
+  "author": "Grey Pan",
   "license": "MIT",
   "repository": {
     "type": "git",
